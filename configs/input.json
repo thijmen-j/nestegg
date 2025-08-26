@@ -1,0 +1,135 @@
+{
+  "persoon1": {
+    "geboortedatum": "01-01-1980",
+    "bruto_jaarinkomen": 80000,
+    "inkomensgroei": 0,
+    "gewenste_pensioenleeftijd": 67,
+    "pensioen_pijler2_huidig": 1500,
+    "pensioen_pijler2_jaarpremie": 0,
+    "pijler3_huidig": 0,
+    "pijler3_jaarlijkse_inleg": 0
+  },
+  "persoon2": {
+    "geboortedatum": "01-01-2005",
+    "bruto_jaarinkomen": 0,
+    "inkomensgroei": 0,
+    "gewenste_pensioenleeftijd": 67,
+    "pensioen_pijler2_huidig": 0,
+    "pensioen_pijler2_jaarpremie": 0,
+    "pijler3_huidig": 0,
+    "pijler3_jaarlijkse_inleg": 0
+  },
+  "huishouden": {
+    "fiscale_partner": false,
+    "kinderen_aantal": 2,
+    "huidige_jaarlijkse_uitgaven": 30000,
+    "woning": {
+      "woz_waarde": 400000,
+      "hypotheek_type": "annuiteit",
+      "hypotheek_origineel": 300000,
+      "hypotheek_restschuld": 200000,
+      "hypotheek_rente": 0.025,
+      "rentevaste_einddatum": "2030-01-01",
+      "hypotheek_einddatum": "2050-01-01"
+    },
+    "vermogen": {
+      "spaargeld": 0,
+      "beleggingen": 0,
+      "overig_vermogen": 0,
+      "overige_schulden": 0
+    }
+  },
+  "parameters": {
+    "start_jaar_simulatie": 2025,
+    "eind_jaar_simulatie": 2065,
+    "levensverwachting_vanaf_pensioen": 90,
+    "inflatie": 0.02,
+    "rendement_beleggingen": 0.05,
+    "rendement_spaargeld": 0.01,
+    "toekomstige_hypotheek_rente": 0.04,
+    "allocatie_overschot_sparen": 0.4,
+    "pensioen_rekenrente": 0.02,
+    "belastingtarieven_box1": [
+      { "schijf": 1, "inkomen_tot": 38441, "tarief": 0.3582 },
+      { "schijf": 2, "inkomen_tot": 76817, "tarief": 0.3748 },
+      { "schijf": 3, "inkomen_boven": 76817, "tarief": 0.495 }
+    ],
+    "belastingtarieven_box1_aow": [
+      { "schijf": 1, "inkomen_tot": 38441, "tarief": 0.1792 },
+      { "schijf": 2, "inkomen_tot": 76817, "tarief": 0.3748 },
+      { "schijf": 3, "inkomen_boven": 76817, "tarief": 0.495 }
+    ],
+    "heffingskortingen": {
+      "algemene_heffingskorting": {
+        "max": 3362,
+        "afbouw_vanaf": 24904,
+        "afbouw_percentage": 0.0657
+      },
+      "algemene_heffingskorting_aow": {
+        "max": 1735,
+        "afbouw_vanaf": 24904,
+        "afbouw_percentage": 0.03391
+      },
+      "arbeidskorting": {
+        "max": 0,
+        "afbouw_vanaf": 0,
+        "afbouw_percentage": 0
+      },
+      "arbeidskorting_2025": {
+        "niet_aow": {
+          "t1_max": 12169,
+          "t2_max": 26288,
+          "t3_max": 43071,
+          "p1": 0.08053,
+          "b2": 980,
+          "p2": 0.3003,
+          "b3": 5220,
+          "p3": 0.02258,
+          "b4": 5599,
+          "p4": 0.0651
+        },
+        "aow_hele_jaar": {
+          "t1_max": 12169,
+          "t2_max": 26288,
+          "t3_max": 43071,
+          "p1": 0.04029,
+          "b2": 491,
+          "p2": 0.15023,
+          "b3": 2612,
+          "p3": 0.0113,
+          "b4": 2802,
+          "p4": 0.03257
+        }
+      },
+      "inkomensafhankelijke_combinatiekorting": {
+        "max": 2956,
+        "opbouw_vanaf": 5547,
+        "opbouw_percentage": 0.1145
+      },
+      "ouderenkorting": {
+        "max": 1835,
+        "afbouw_vanaf": 44773,
+        "afbouw_percentage": 0.15
+      },
+      "alleenstaande_ouderenkorting": 524
+    },
+    "hypotheekrenteaftrek_max_tarief": 0.3697,
+    "eigenwoningforfait": [
+      { "van_woz": 75000, "tot_woz": 1310000, "percentage": 0.0035 }
+    ],
+    "AOW": {
+      "AOW_leeftijd_jaren": 67,
+      "bruto_maand_alleenstaand": 1580.92,
+      "bruto_maand_samenwonend_pp": 1081.5
+    },
+    "box3": {
+      "heffingsvrij_vermogen_pp": 57000,
+      "forfaitair_rendement": {
+        "spaargeld": 0.01,
+        "beleggingen": 0.0604,
+        "schulden": 0.0247
+      },
+      "belastingtarief": 0.36
+    }
+  }
+}

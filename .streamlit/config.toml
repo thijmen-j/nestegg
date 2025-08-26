@@ -1,0 +1,48 @@
+[theme]
+base = "light"
+
+# Colors
+primaryColor = "#5C7D62"                # Lighter green as primary
+backgroundColor = "#FFFFFF"             # White background
+secondaryBackgroundColor = "#D8E4D9"    # Lighter green background for widget areas
+textColor = "#1A331E"                   # Darkest green for text
+linkColor = "#355E79"                   # Dark blue for links
+borderColor = "#859287"                 # Gray for borders
+
+# Chart palettes for Plotly, Altair, Vega-Lite
+chartCategoricalColors = [
+    "#5C7D62",  # medium green
+    "#D8E4D9",  # light green
+    "#75689A",  # purple
+    "#BCA7F7",  # light purple
+    "#F8DC78",  # yellow
+    "#F7BCA7",  # peach
+    "#A7E6F7",  # light blue
+    "#7ED6A7",  # lighter green
+    "#A7F7D6",  # mint green
+    "#1A331E"   # dark green
+]
+chartSequentialColors = [
+    "#D8E4D9",  # light green
+    "#BCA7F7",  # light purple
+    "#7ED6A7",  # lighter green
+    "#5C7D62",  # medium green
+    "#F8DC78",  # yellow
+    "#A7E6F7",  # light blue
+    "#A7F7D6",  # mint green
+    "#F7BCA7",  # peach
+    "#75689A",  # purple
+    "#1A331E"   # dark green
+]
+
+# Sidebar customization
+[theme.sidebar]
+backgroundColor = "#D8E4D9"
+textColor = "#1A331E"
+linkColor = "#355E79"
+showWidgetBorder = true
+borderColor = "#859287"
+
+# Optional border radius overrides (e.g., for buttons, dataframes)
+baseRadius = "small"
+buttonRadius = "medium"
